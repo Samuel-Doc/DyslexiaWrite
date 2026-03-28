@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #F9F7F2;
+    --foreground: #2D2D2D;
+    --primary: #7C3AED;
+    --primary-foreground: #FFFFFF;
+    --secondary: #F3F0EA;
+    --secondary-foreground: #2D2D2D;
+    --muted: #F0EBE0;
+    --muted-foreground: #6B7280;
+    --accent: #E8E2D3;
+    --accent-foreground: #2D2D2D;
+    --destructive: #EF4444;
+    --destructive-foreground: #FFFFFF;
+    --border: #E8E2D3;
+    --input: #FFFFFF;
+    --ring: #7C3AED;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: #1a1a1a;
+    --foreground: #F9F7F2;
+    --primary: #8B5CF6;
+    --primary-foreground: #FFFFFF;
+    --secondary: #2D2D2D;
+    --secondary-foreground: #F9F7F2;
+    --muted: #374151;
+    --muted-foreground: #9CA3AF;
+    --accent: #374151;
+    --accent-foreground: #F9F7F2;
+    --destructive: #DC2626;
+    --destructive-foreground: #FFFFFF;
+    --border: #374151;
+    --input: #2D2D2D;
+    --ring: #8B5CF6;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+.font-lexend {
+  font-family: var(--font-lexend), sans-serif;
+}
